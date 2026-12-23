@@ -129,20 +129,20 @@
 
         // ============================================================
         //  QWERTY  -  alpha keys only; everything else falls through to Dvorak
-        //  R0 |  -  |  -  |  -  |  -  |  -  |  -  |  -  ||  -  |  -  |  -  |  -  |  -  |  -  |  -  |
-        //  R1 |  -  |  Q  |  W  |  E  |  R  |  T  |  -  ||  -  |  Y  |  U  |  I  |  O  |  P  |  -  |
-        //  R2 |  -  |  A  |  S  |  D  |  F  |  G  |  -  ||  -  |  H  |  J  |  K  |  L  |  ;  |  -  |
-        //  R3 |  -  |  Z  |  X  |  C  |  V  |  B  |  -  ||  -  |  N  |  M  |  ,  |  .  |  '  |  -  |
-        //  R4 |  -  |  -  |  -  |  -  |  -  |  -  |  -  ||  -  |  -  |  -  |  -  |  -  |  -  |  -  |
-        //  R5 |     |     |     |     |  -  |  -  |     ||     |  -  |  -  |     |     |     |     |
+        //  R0 |  -  |  -  |  -  |  -  |  -  |  -  |  -  ||  -  |  -  |  -  |  -  |  -  |  -  |to DEF|
+        //  R1 |  -  |  Q  |  W  |  E  |  R  |  T  |  -  ||  -  |  Y  |  U  |  I  |  O  |  P  |  -   |
+        //  R2 |  -  |  A  |  S  |  D  |  F  |  G  |  -  ||  -  |  H  |  J  |  K  |  L  |  ;  |  -   |
+        //  R3 |  -  |  Z  |  X  |  C  |  V  |  B  |  -  ||  -  |  N  |  M  |  ,  |  .  |  '  |  -   |
+        //  R4 |  -  |  -  |  -  |  -  |  -  |  -  |  -  ||  -  |  -  |  -  |  -  |  -  |  -  |  -   |
+        //  R5 |     |     |     |     |  -  |  -  |     ||     |  -  |  -  |     |     |     |      |
         // ============================================================
         qwerty_layer {
             bindings = <
-&trans    &trans    &trans    &trans    &trans    &trans    &trans              &trans      &trans    &trans    &trans    &trans    &trans    &trans
+&trans    &trans    &trans    &trans    &trans    &trans    &trans              &trans      &trans    &trans    &trans    &trans    &trans    &to DEF
 &trans    &kp Q     &kp W     &kp E     &kp R     &kp T     &trans              &trans      &kp Y     &kp U     &kp I     &kp O     &kp P     &trans
 &trans    &kp A     &kp S     &kp D     &kp F     &kp G     &trans              &trans      &kp H     &kp J     &kp K     &kp L     &kp SEMI  &trans
 &trans    &kp Z     &kp X     &kp C     &kp V     &kp B     &trans              &trans      &kp N     &kp M     &kp COMMA &kp DOT   &kp SQT   &trans
-&to DEF   &trans    &trans    &trans    &trans    &trans    &trans              &trans      &trans    &trans    &trans    &trans    &trans    &trans
+&trans    &trans    &trans    &trans    &trans    &trans    &trans              &trans      &trans    &trans    &trans    &trans    &trans    &trans
 &none     &none     &none     &none     &trans    &trans    &none               &none       &trans    &trans    &none     &none     &none     &none
             >;
         };
@@ -151,16 +151,16 @@
         //  GAMING  -  Azeron-style left-hand cluster. Right half = QWERTY alphas.
         //  WASD diamond: W=R1C3, A=R2C2, S=R2C3, D=R2C4.
         //  Number row shifted right so 1..5 sit directly above Q W E R T.
-        //  R0 | ESC  | GRV |  1  |  2  |  3  |    4    |  5   ||  -  |  -  |  -  |  -  |  -  |  -  |  -  |
-        //  R1 |to DEF| TAB |  Q  |  W  |  E  |    R    |  T   ||  -  |  Y  |  U  |  I  |  O  |  P  |  -  |
-        //  R2 |  -   |LSHFT|  A  |  S  |  D  |    F    |  G   ||  -  |  H  |  J  |  K  |  L  |  ;  |  -  |
-        //  R3 |  -   |LCTRL|  Z  |  X  |  C  |    V    |  B   ||  -  |  N  |  M  |  ,  |  .  |  /  |  -  |
-        //  R4 |  -   | ADJ |  M  |  N  | TAB | LWR/SPC | RSE  ||  -  |  -  |  -  |  -  |  -  |  -  |  -  |
-        //  R5 |  -   |  -  |  -  |  -  |  J  |   ALT   |  -   ||  -  |  -  |  -  |  -  |  -  |  -  |  -  |
+        //  R0 | ESC  | GRV |  1  |  2  |  3  |    4    |  5   ||  -  |  -  |  -  |  -  |  -  |  -  |to DEF|
+        //  R1 |to DEF| TAB |  Q  |  W  |  E  |    R    |  T   ||  -  |  Y  |  U  |  I  |  O  |  P  |  -   |
+        //  R2 |  -   |LSHFT|  A  |  S  |  D  |    F    |  G   ||  -  |  H  |  J  |  K  |  L  |  ;  |  -   |
+        //  R3 |  -   |LCTRL|  Z  |  X  |  C  |    V    |  B   ||  -  |  N  |  M  |  ,  |  .  |  /  |  -   |
+        //  R4 |  -   | ADJ |  M  |  N  | TAB | LWR/SPC | RSE  ||  -  |  -  |  -  |  -  |  -  |  -  |  -   |
+        //  R5 |  -   |  -  |  -  |  -  |  J  |   ALT   |  -   ||  -  |  -  |  -  |  -  |  -  |  -  |  -   |
         // ============================================================
         gaming_layer {
             bindings = <
-&kp ESC   &kp GRAVE &kp N1    &kp N2    &kp N3    &kp N4    &kp N5              &trans      &trans    &trans    &trans    &trans    &trans    &trans
+&kp ESC   &kp GRAVE &kp N1    &kp N2    &kp N3    &kp N4    &kp N5              &trans      &trans    &trans    &trans    &trans    &trans    &to DEF
 &to DEF   &kp TAB   &kp Q     &kp W     &kp E     &kp R     &kp T               &trans      &kp Y     &kp U     &kp I     &kp O     &kp P     &trans
 &none     &kp LSHFT &kp A     &kp S     &kp D     &kp F     &kp G               &trans      &kp H     &kp J     &kp K     &kp L     &kp SEMI  &trans
 &none     &kp LCTRL &kp Z     &kp X     &kp C     &kp V     &kp B               &trans      &kp N     &kp M     &kp COMMA &kp DOT   &kp FSLH  &trans
